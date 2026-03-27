@@ -1,0 +1,10 @@
+.titulo-principal{
+    font-size: 40px;
+    font-weight: bolder;
+}
+button{
+    color: black;
+    padding: 10px;
+    background-color: #f32525;
+    border-radius: 20px;
+}
